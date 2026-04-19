@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Command Center - Leaderboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Leaderboard</h1>
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="students.html">Students</a>
+        <a class="active" href="leaderboard.html">Leaderboard</a>
+      </nav>
+    </header>
+
+    <section class="panel">
+      <table class="table">
+        <thead>
+          <tr><th>Rank</th><th>Name</th><th>Total Hours</th><th>Completion</th></tr>
+        </thead>
+        <tbody id="leaderboardBody"></tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h3>Hours Overview</h3>
+      <canvas id="weekChart" height="120"></canvas>
+    </section>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
